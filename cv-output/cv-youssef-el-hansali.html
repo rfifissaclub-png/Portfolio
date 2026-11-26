@@ -31,13 +31,12 @@ body {
 }
 .page { 
   width: 210mm; 
-  height: 297mm; 
-  max-height: 297mm;
+  min-height: 297mm;
   padding: 12mm 15mm 10mm; 
   position: relative; 
-  overflow: hidden;
   display: flex;
   flex-direction: column;
+  margin: 0 auto;
 }
 
 /* HEADER */
@@ -354,13 +353,103 @@ section { margin-bottom: 8px; }
   body {
     background: transparent;
   }
+  .page {
+    width: 210mm !important;
+    height: 297mm !important;
+    max-height: 297mm !important;
+    padding: 12mm 15mm 10mm !important;
+    overflow: hidden !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+  }
 }
 
-@media screen and (max-width: 650px) {
+@media screen and (max-width: 850px) {
+  body {
+    background: #f1f5f9;
+    padding-top: 60px;
+    padding-bottom: 24px;
+  }
   .cv-floating-actions {
-    position: static;
-    margin: 10px auto;
-    width: max-content;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    border-radius: 0;
+    justify-content: center;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    padding: 10px 12px;
+  }
+  .page {
+    width: 95%;
+    max-width: 720px;
+    height: auto;
+    min-height: auto;
+    max-height: none;
+    padding: 24px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    padding-top: 65px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  .cv-floating-actions {
+    gap: 6px;
+    padding: 8px 6px;
+  }
+  .cv-action-btn {
+    font-size: 8pt;
+    padding: 6px 10px;
+    gap: 5px;
+  }
+  .page {
+    width: 100%;
+    padding: 16px 12px;
+    border-radius: 8px;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .identity {
+    flex-direction: row;
+    gap: 12px;
+    width: 100%;
+  }
+  .photo {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+  }
+  h1 {
+    font-size: 18pt;
+  }
+  .subtitle {
+    font-size: 10pt;
+  }
+  .contact-box {
+    text-align: left;
+    width: 100%;
+    border-top: 1px dashed var(--line);
+    padding-top: 8px;
+  }
+  .footer {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+    align-items: center;
   }
 }
 

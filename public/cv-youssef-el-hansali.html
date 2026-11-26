@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Youssef El Hansali — Développeur Full Stack & Mobile — CV</title>
+<style>
+@page { 
+  size: A4; 
+  margin: 0; 
+}
+:root { 
+  --navy: #0f1d33; 
+  --blue: #1d4ed8; 
+  --blue-dark: #1e40af;
+  --accent: #2563eb; 
+  --lime: #16a34a; 
+  --ink: #1e293b; 
+  --muted: #475569; 
+  --line: #e2e8f0; 
+  --bg-card: #f8fafc;
+}
+* { box-sizing: border-box; }
+body { 
+  margin: 0; 
+  color: var(--ink); 
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
+  font-size: 9pt; 
+  line-height: 1.36; 
+  background: #ffffff;
+}
+.page { 
+  width: 210mm; 
+  min-height: 297mm;
+  padding: 12mm 15mm 10mm; 
+  position: relative; 
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+}
+
+/* HEADER */
+.header { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  border-bottom: 2px solid var(--accent); 
+  padding-bottom: 10px; 
+}
+.identity { 
+  display: flex; 
+  gap: 14px; 
+  align-items: center; 
+}
+.photo { 
+  width: 24mm; 
+  height: 24mm; 
+  border-radius: 50%; 
+  object-fit: cover; 
+  border: 2.5px solid var(--accent); 
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.15);
+}
+h1 { 
+  font-size: 23pt; 
+  line-height: 1.05; 
+  letter-spacing: -0.6px; 
+  color: var(--navy); 
+  margin: 0 0 4px; 
+  font-weight: 800;
+}
+.subtitle { 
+  font-size: 11pt; 
+  color: var(--accent); 
+  font-weight: 700; 
+  margin: 0 0 4px; 
+  letter-spacing: -0.2px;
+}
+.location-badge {
+  font-size: 8.2pt;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.contact-box { 
+  text-align: right; 
+  font-size: 8.2pt; 
+  line-height: 1.55; 
+  color: #334155; 
+}
+.contact-box a { 
+  color: #1e293b; 
+  text-decoration: none; 
+  font-weight: 500;
+}
+.contact-box a:hover {
+  color: var(--accent);
+}
+.contact-box .phone-highlight {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 8.8pt;
+}
+
+/* KICKERS / SECTION HEADERS */
+.kicker { 
+  color: var(--accent); 
+  font-weight: 800; 
+  letter-spacing: 1.2px; 
+  text-transform: uppercase; 
+  font-size: 7.4pt; 
+  margin: 9px 0 5px; 
+  border-bottom: 1.5px solid var(--line); 
+  padding-bottom: 3px; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* PROFILE SUMMARY */
+.summary { 
+  font-size: 9.3pt; 
+  margin: 0; 
+  color: #334155; 
+  line-height: 1.45;
+  background: var(--bg-card);
+  padding: 8px 12px;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 4px 4px 0;
+}
+
+/* 2-COLUMN GRID */
+.grid { 
+  display: grid; 
+  grid-template-columns: 1.52fr 0.98fr; 
+  gap: 11mm; 
+  margin-top: 8px; 
+  flex: 1;
+}
+
+section { margin-bottom: 8px; }
+
+/* TIMELINE & FORMATION */
+.timeline { 
+  border-left: 2px solid #cbd5e1; 
+  padding-left: 10px; 
+  margin-left: 3px;
+}
+.timeline .item { 
+  position: relative; 
+  margin: 0 0 7px;
+}
+.timeline .item:before { 
+  content: ''; 
+  width: 7px; 
+  height: 7px; 
+  border-radius: 50%; 
+  background: var(--accent); 
+  position: absolute; 
+  left: -14.5px; 
+  top: 3.5px; 
+}
+.item-head { 
+  display: flex; 
+  justify-content: space-between; 
+  gap: 8px; 
+}
+.item-title { 
+  font-weight: 700; 
+  color: var(--navy); 
+  font-size: 9.1pt;
+}
+.item-date { 
+  color: var(--accent); 
+  font-weight: 700; 
+  white-space: nowrap; 
+  font-size: 8.2pt;
+}
+.item-place { 
+  color: var(--muted); 
+  font-style: italic; 
+  font-size: 8.3pt; 
+  margin-top: 1px;
+}
+.item-desc {
+  color: #334155;
+  font-size: 8.4pt;
+  margin: 2px 0 0;
+  line-height: 1.35;
+}
+
+/* PROJECTS CARDS */
+.project { 
+  padding: 6px 9px; 
+  border-left: 3.5px solid var(--accent); 
+  margin: 0 0 6px; 
+  background: var(--bg-card); 
+  border-radius: 0 4px 4px 0;
+  border-top: 1px solid #edf2f7;
+  border-right: 1px solid #edf2f7;
+  border-bottom: 1px solid #edf2f7;
+}
+.project-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.project-title { 
+  font-weight: 800; 
+  color: var(--navy); 
+  font-size: 9.1pt;
+}
+.project-badge {
+  font-size: 7.2pt;
+  color: var(--accent);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.project-desc { 
+  color: #334155; 
+  font-size: 8.3pt; 
+  margin-top: 2px; 
+  line-height: 1.33;
+}
+.project-tags { 
+  color: var(--blue-dark); 
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; 
+  font-size: 7.5pt; 
+  margin-top: 3px; 
+  font-weight: 600;
+}
+
+/* SIDEBAR: SKILLS & PILLS */
+.skill-group { 
+  margin: 0 0 6px; 
+}
+.skill-label { 
+  color: var(--navy); 
+  font-weight: 700; 
+  display: block; 
+  font-size: 8.5pt;
+  margin-bottom: 1px; 
+}
+.skill-text { 
+  color: #334155; 
+  font-size: 8.2pt;
+  line-height: 1.35;
+}
+
+.pill-row { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 3.5px; 
+}
+.pill { 
+  color: var(--navy); 
+  border: 1px solid #cbd5e1; 
+  background: var(--bg-card); 
+  padding: 2.5px 6px; 
+  font-size: 7.6pt; 
+  border-radius: 3px; 
+  font-weight: 500;
+}
+.pill-lang {
+  color: var(--navy);
+  border: 1px solid #cbd5e1;
+  background: #f1f5f9;
+  padding: 3px 7px;
+  font-size: 7.8pt;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.quote { 
+  border-top: 1px solid var(--line); 
+  margin-top: 7px; 
+  padding-top: 6px; 
+  color: var(--accent); 
+  font-style: italic; 
+  font-size: 8pt; 
+  line-height: 1.35;
+}
+
+/* FLOATING ACTION BAR FOR PREVIEW & DOWNLOAD */
+.cv-floating-actions {
+  position: fixed;
+  top: 18px;
+  right: 20px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(15, 29, 51, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 8px 14px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.cv-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: inherit;
+  font-size: 8.5pt;
+  font-weight: 700;
+  padding: 7px 15px;
+  border-radius: 9999px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.btn-pdf-download {
+  background: #16a34a;
+  color: #ffffff;
+  box-shadow: 0 3px 12px rgba(22, 163, 74, 0.35);
+}
+
+.btn-pdf-download:hover {
+  background: #15803d;
+  transform: translateY(-1px);
+}
+
+.btn-pdf-print {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.btn-pdf-print:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.btn-back-portfolio {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.btn-back-portfolio:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+@media print {
+  .cv-floating-actions {
+    display: none !important;
+  }
+  body {
+    background: transparent;
+  }
+  .page {
+    width: 210mm !important;
+    height: 297mm !important;
+    max-height: 297mm !important;
+    padding: 12mm 15mm 10mm !important;
+    overflow: hidden !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+  }
+}
+
+@media screen and (max-width: 850px) {
+  body {
+    background: #f1f5f9;
+    padding-top: 60px;
+    padding-bottom: 24px;
+  }
+  .cv-floating-actions {
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    border-radius: 0;
+    justify-content: center;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    padding: 10px 12px;
+  }
+  .page {
+    width: 95%;
+    max-width: 720px;
+    height: auto;
+    min-height: auto;
+    max-height: none;
+    padding: 24px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    padding-top: 65px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  .cv-floating-actions {
+    gap: 6px;
+    padding: 8px 6px;
+  }
+  .cv-action-btn {
+    font-size: 8pt;
+    padding: 6px 10px;
+    gap: 5px;
+  }
+  .page {
+    width: 100%;
+    padding: 16px 12px;
+    border-radius: 8px;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .identity {
+    flex-direction: row;
+    gap: 12px;
+    width: 100%;
+  }
+  .photo {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+  }
+  h1 {
+    font-size: 18pt;
+  }
+  .subtitle {
+    font-size: 10pt;
+  }
+  .contact-box {
+    text-align: left;
+    width: 100%;
+    border-top: 1px dashed var(--line);
+    padding-top: 8px;
+  }
+  .footer {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+    align-items: center;
+  }
+}
+
+/* FOOTER */
+.footer { 
+  margin-top: auto;
+  border-top: 1px solid var(--line); 
+  padding-top: 4px; 
+  display: flex; 
+  justify-content: space-between; 
+  color: #64748b; 
+  font-size: 7pt; 
+}
+</style>
+</head>
+<body>
+<!-- BARRE D'ACTIONS FLOTTANTE -->
+<div class="cv-floating-actions">
+  <a href="/cv-youssef-el-hansali.pdf" download="CV-Youssef-El-Hansali.pdf" class="cv-action-btn btn-pdf-download" title="Télécharger le fichier PDF officiel">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+    <span>Télécharger en PDF</span>
+  </a>
+
+  <button type="button" onclick="window.print()" class="cv-action-btn btn-pdf-print" title="Imprimer ou enregistrer en PDF via le navigateur">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+    <span>Imprimer / PDF</span>
+  </button>
+
+  <a href="/" class="cv-action-btn btn-back-portfolio">
+    <span>← Portfolio</span>
+  </a>
+</div>
+
+<div class="page">
+  <!-- EN-TÊTE PROFESSIONNEL -->
+  <header class="header">
+    <div class="identity">
+      <img class="photo" src="../public/portfolio-avatar.png" alt="Youssef El Hansali">
+      <div>
+        <h1>Youssef El Hansali</h1>
+        <p class="subtitle">Développeur Full Stack &amp; Mobile · 2ᵉ année</p>
+        <div class="location-badge">CMC Tamesna · Meknès &amp; Rabat, Maroc</div>
+      </div>
+    </div>
+    <div class="contact-box">
+      <span class="phone-highlight">📞 +212 6 44900591</span><br>
+      <a href="mailto:elhansaliyoussef8@gmail.com">✉️ elhansaliyoussef8@gmail.com</a><br>
+      <a href="https://linkedin.com/in/youssef-elhansali-15a48639b/" target="_blank">🔗 linkedin.com/in/youssef-elhansali</a><br>
+      <a href="https://github.com/rfifissaclub-png" target="_blank">💻 github.com/rfifissaclub-png</a>
+    </div>
+  </header>
+
+  <!-- ACCROCHE PROFESSIONNELLE -->
+  <div class="kicker">Profil &amp; Positionnement</div>
+  <p class="summary">
+    Développeur passionné en 2ᵉ année à la Cité des Métiers et des Compétences (CMC Tamesna), spécialisé dans la conception d’applications web modernes et mobiles réactives. Alliant sens du produit, architecture logicielle propre et méthodologie Agile (Scrum/Kanban), je transforme des problématiques métier concrètes en solutions fiables, performantes et centrées sur l’utilisateur.
+  </p>
+
+  <!-- CORPS DU CV EN 2 COLONNES -->
+  <div class="grid">
+    <!-- COLONNE PRINCIPALE (EXPÉRIENCE, PROJETS, FORMATION) -->
+    <div>
+      <!-- EXPÉRIENCE PROFESSIONNELLE -->
+      <section>
+        <div class="kicker">Expérience professionnelle</div>
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Stage d'Initiation — Développeur Full Stack</span>
+            <span class="item-date">Juillet — Septembre 2026</span>
+          </div>
+          <div class="item-place">Conseils et Solutions Progiciels (CSP) · Meknès, Maroc</div>
+          <p class="item-desc">
+            Premier stage professionnel réalisé chez <strong>Conseils et Solutions Progiciels (CSP)</strong> à Meknès : immersion pratique, conception et développement du système SaaS multi-tenant <strong>TMS (Ticket Management System)</strong> (modélisation de la base de données, logique de routage par compétences et dashboards KPI).
+          </p>
+        </div>
+      </section>
+
+      <!-- PROJETS CLÉS & RÉALISATIONS -->
+      <section>
+        <div class="kicker">Projets d’envergure &amp; Réalisations</div>
+        
+        <div class="project">
+          <div class="project-title-row">
+            <span class="project-title">NOUR Center — Plateforme Scolaire PWA</span>
+            <span class="project-badge">Production &amp; PWA</span>
+          </div>
+          <div class="project-desc">Système complet multi-rôles (Admin, Profs, Élèves) : émargement par QR Pass dynamique, suivi des cotisations et synchronisation API Google Sheets.</div>
+          <div class="project-tags">Next.js · TypeScript · Prisma · Tailwind CSS · PWA</div>
+        </div>
+
+        <div class="project">
+          <div class="project-title-row">
+            <span class="project-title">TMS — Ticket Management System</span>
+            <span class="project-badge">SaaS Multi-Tenant</span>
+          </div>
+          <div class="project-desc">Plateforme SaaS de support client avec isolation étanche des données, moteur d'affectation par compétences et métriques de résolution en direct.</div>
+          <div class="project-tags">PHP · TypeScript · Blade · Docker · MySQL</div>
+        </div>
+
+        <div class="project">
+          <div class="project-title-row">
+            <span class="project-title">MY-CMC — Portail Institutionnel National</span>
+            <span class="project-badge">Plateforme Web</span>
+          </div>
+          <div class="project-desc">Portail centralisant les 6 pôles nationaux, le référentiel académique, la gestion des filières et le canal d'annonces pédagogiques ciblées.</div>
+          <div class="project-tags">TypeScript · PHP · MySQL · Tailwind CSS</div>
+        </div>
+
+        <div class="project">
+          <div class="project-title-row">
+            <span class="project-title">Mafia Game &amp; ARIA Assistant</span>
+            <span class="project-badge">Mobile &amp; IA</span>
+          </div>
+          <div class="project-desc">Jeux multijoueur en temps réel et assistant intelligent sur mobile (Flutter/Dart) avec workflow assisté par IA.</div>
+          <div class="project-tags">Flutter · Dart · Node.js · Prompt Engineering</div>
+        </div>
+      </section>
+
+      <!-- FORMATION -->
+      <section>
+        <div class="kicker">Formation académique</div>
+        <div class="timeline">
+          <div class="item">
+            <div class="item-head">
+              <span class="item-title">Technicien Spécialisé en Développement Digital</span>
+              <span class="item-date">2025 — Présent</span>
+            </div>
+            <div class="item-place">Cité des Métiers et des Compétences (CMC) Tamesna · 2ᵉ année</div>
+            <p class="item-desc">Architecture logicielle, développement web/mobile full stack, bases de données, DevOps &amp; méthodes Agiles.</p>
+          </div>
+          <div class="item">
+            <div class="item-head">
+              <span class="item-title">Baccalauréat Sciences Physiques</span>
+              <span class="item-date">2025</span>
+            </div>
+            <div class="item-place">Lycée Ibn Sina · Sabaa Aiyoun</div>
+          </div>
+          <div class="item">
+            <div class="item-head">
+              <span class="item-title">Cursus d'Anglais — Intermediate 2 (CEF B1/B2)</span>
+              <span class="item-date">2022 — 2024</span>
+            </div>
+            <div class="item-place">American Language Center (ALC) · Meknès</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- COLONNE LATÉRALE (COMPÉTENCES, LANGUES, ATOUTS) -->
+    <aside>
+      <section>
+        <div class="kicker">Compétences techniques</div>
+        <div class="skill-group">
+          <span class="skill-label">Front-End</span>
+          <span class="skill-text">React.js, Next.js, React Native, TypeScript, JavaScript ES6+, HTML5, CSS3, Tailwind CSS, Framer Motion.</span>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">Back-End &amp; Bases de Données</span>
+          <span class="skill-text">PHP (Laravel / Blade), Node.js, Python, Prisma ORM, MySQL, PostgreSQL, SQLite, RESTful APIs.</span>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">Mobile &amp; IA</span>
+          <span class="skill-text">Flutter &amp; Dart (assisté par IA), Prompt Engineering avancé, intégrations LLM.</span>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">DevOps &amp; Outils</span>
+          <span class="skill-text">Docker, Docker Compose, Git, GitHub (CI/CD workflows), VS Code, Linux, Figma.</span>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">Méthodologies</span>
+          <span class="skill-text">Agile Scrum, Kanban, itérations courtes, priorisation valeur métier, tests et clean code.</span>
+        </div>
+      </section>
+
+      <section>
+        <div class="kicker">Langues</div>
+        <div class="pill-row">
+          <span class="pill-lang">Arabe : Langue maternelle</span>
+          <span class="pill-lang">Français : B2 avancé / professionnel</span>
+          <span class="pill-lang">Anglais : B2 technique (ALC Meknès)</span>
+        </div>
+      </section>
+
+      <section>
+        <div class="kicker">Soft Skills &amp; Atouts</div>
+        <div class="pill-row">
+          <span class="pill">Rigueur architecturale</span>
+          <span class="pill">Autonomie prouvée</span>
+          <span class="pill">Esprit d’équipe</span>
+          <span class="pill">Orientation solution</span>
+          <span class="pill">Veille tech active</span>
+        </div>
+      </section>
+
+      <section>
+        <div class="kicker">Objectif de carrière</div>
+        <p class="item-desc" style="font-size: 8.2pt; line-height: 1.4;">
+          Intégrer une équipe technique dynamique en tant que Développeur Full Stack pour concevoir des produits à fort impact, relever des défis d'architecture complexes et continuer à monter en compétences aux côtés de professionnels chevronnés.
+        </p>
+      </section>
+
+      <p class="quote">
+        « Allier rigueur d'ingénierie et finesse d'interface pour transformer des besoins métiers en expériences numériques fluides et durables. »
+      </p>
+    </aside>
+  </div>
+
+  <!-- PIED DE PAGE -->
+  <footer class="footer">
+    <span>Youssef El Hansali · CV Professionnel 2026</span>
+    <span>Portfolio &amp; Dépôts : github.com/rfifissaclub-png</span>
+    <span>Tél : +212 6 44900591</span>
+  </footer>
+</div>
+</body>
+</html>
