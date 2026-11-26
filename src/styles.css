@@ -650,18 +650,51 @@ h1 em,h2 em { font-style:normal; color:var(--lime); }
   .modal-action-btn { width: 100%; justify-content: center; }
   
   /* Profile Drawer responsive */
-  .pu-tabs-bar { padding: 0 12px; overflow-x: auto; gap: 4px; }
-  .pu-tab-btn { padding: 10px 12px; font-size: 11px; white-space: nowrap; }
-  .pu-viewport { padding: 16px 14px; max-height: calc(94vh - 120px); }
-  .pu-split-grid { grid-template-columns: 1fr; gap: 16px; }
-  .pu-skills-grid { grid-template-columns: 1fr; gap: 12px; }
-  .pu-card-glass, .pu-card-3d { padding: 18px 16px; }
-  .pu-header-actions { display: none; }
-  .pu-stats-row { grid-template-columns: 1fr; }
-  .pu-cta-btns { flex-direction: column; }
+  .profile-clean-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 16px 14px;
+  }
+  .pu-header-left {
+    gap: 12px;
+  }
+  .pu-header-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+  }
+  .pu-header-actions .button {
+    flex: 1 1 calc(50% - 6px);
+    font-size: 11px;
+    padding: 8px 10px;
+    min-height: 38px;
+    justify-content: center;
+  }
+  .pu-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 34px;
+    height: 34px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+  }
+
+  .pu-tabs-bar { padding: 0 8px; overflow-x: auto; gap: 4px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+  .pu-tab-btn { padding: 10px 10px; font-size: 10.5px; white-space: nowrap; }
+  .pu-tab-btn span { font-size: 10.5px; }
+  .pu-viewport { padding: 14px 10px; max-height: calc(94vh - 170px); }
+  .pu-split-grid { grid-template-columns: 1fr; gap: 14px; }
+  .pu-skills-grid { grid-template-columns: 1fr; gap: 10px; }
+  .pu-card-glass, .pu-card-3d { padding: 16px 14px; border-radius: 10px; }
+  .pu-card-headline { font-size: 16px; line-height: 1.4; }
+  .pu-stats-row { grid-template-columns: 1fr; gap: 10px; }
+  .pu-cta-btns { flex-direction: column; gap: 8px; }
   .pu-cta-btns a { width: 100%; justify-content: center; }
-  .pu-cci-grid { grid-template-columns: 1fr; }
-  .pu-sub-contacts { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .pu-cci-grid { grid-template-columns: 1fr; gap: 10px; }
+  .pu-sub-contacts { flex-direction: column; align-items: flex-start; gap: 4px; font-size: 11px; }
 
   .site-footer { flex-direction: column; gap: 10px; padding: 18px 16px; text-align: center; }
 }
