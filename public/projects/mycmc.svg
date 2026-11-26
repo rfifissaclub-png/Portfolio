@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+    <defs>
+      <linearGradient id="bg-cmc" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#121a0c"/>
+        <stop offset="50%" stop-color="#1c2712"/>
+        <stop offset="100%" stop-color="#080e05"/>
+      </linearGradient>
+    </defs>
+    <rect width="800" height="500" fill="url(#bg-cmc)"/>
+    <g opacity="0.08" stroke="#d4fb62" stroke-width="1">
+      <path d="M0,50 H800 M0,100 H800 M0,150 H800 M0,200 H800 M0,250 H800 M0,300 H800 M0,350 H800 M0,400 H800 M0,450 H800"/>
+      <path d="M100,0 V500 M200,0 V500 M300,0 V500 M400,0 V500 M500,0 V500 M600,0 V500 M700,0 V500"/>
+    </g>
+    <rect x="50" y="40" width="700" height="420" rx="16" fill="#16210f" stroke="#d4fb62" stroke-opacity="0.3" stroke-width="1.5"/>
+    <rect x="50" y="40" width="700" height="44" rx="16" fill="#0d1409"/>
+    <circle cx="80" cy="62" r="6" fill="#ef4444" opacity="0.8"/>
+    <circle cx="102" cy="62" r="6" fill="#f59e0b" opacity="0.8"/>
+    <circle cx="124" cy="62" r="6" fill="#10b981" opacity="0.8"/>
+    <text x="400" y="67" fill="#d4fb62" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1">MY-CMC · CITÉ DES MÉTIERS ET DES COMPÉTENCES</text>
+
+    <!-- Main Navigation Bar inside App -->
+    <rect x="80" y="105" width="640" height="50" rx="8" fill="#1f2d15" stroke="#d4fb62" stroke-opacity="0.2"/>
+    <text x="105" y="135" fill="#d4fb62" font-family="system-ui" font-size="14" font-weight="800">CMC TAMESNA PORTAL</text>
+    <text x="320" y="134" fill="#ecfccb" font-family="system-ui" font-size="11">Filières</text>
+    <text x="400" y="134" fill="#a3e635" font-family="system-ui" font-size="11" font-weight="700">Ressources Pédagogiques</text>
+    <text x="590" y="134" fill="#ecfccb" font-family="system-ui" font-size="11">Stagiaires (2A DEV)</text>
+
+    <!-- Grid of Training Modules -->
+    <rect x="80" y="175" width="195" height="125" rx="8" fill="#1b2813" stroke="#a3e635" stroke-opacity="0.3"/>
+    <rect x="95" y="195" width="30" height="30" rx="6" fill="#a3e635" fill-opacity="0.2"/>
+    <text x="110" y="215" fill="#d4fb62" font-family="system-ui" font-size="14" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
+    <text x="135" y="212" fill="#ecfccb" font-family="system-ui" font-size="12" font-weight="700">Développement Full Stack</text>
+    <text x="95" y="245" fill="#a1a1aa" font-family="system-ui" font-size="10">Modules React, Laravel &amp; APIs</text>
+    <rect x="95" y="265" width="165" height="18" rx="4" fill="#d4fb62" fill-opacity="0.15"/>
+    <text x="105" y="278" fill="#d4fb62" font-family="system-ui" font-size="9">38 Projets en cours</text>
+
+    <rect x="300" y="175" width="195" height="125" rx="8" fill="#1b2813" stroke="#a3e635" stroke-opacity="0.3"/>
+    <rect x="315" y="195" width="30" height="30" rx="6" fill="#a3e635" fill-opacity="0.2"/>
+    <text x="330" y="215" fill="#d4fb62" font-family="system-ui" font-size="14" font-weight="700" text-anchor="middle">📱</text>
+    <text x="355" y="212" fill="#ecfccb" font-family="system-ui" font-size="12" font-weight="700">Développement Mobile</text>
+    <text x="315" y="245" fill="#a1a1aa" font-family="system-ui" font-size="10">Flutter, Dart &amp; React Native</text>
+    <rect x="315" y="265" width="165" height="18" rx="4" fill="#d4fb62" fill-opacity="0.15"/>
+    <text x="325" y="278" fill="#d4fb62" font-family="system-ui" font-size="9">24 Projets en cours</text>
+
+    <rect x="520" y="175" width="200" height="125" rx="8" fill="#1b2813" stroke="#a3e635" stroke-opacity="0.3"/>
+    <rect x="535" y="195" width="30" height="30" rx="6" fill="#a3e635" fill-opacity="0.2"/>
+    <text x="550" y="215" fill="#d4fb62" font-family="system-ui" font-size="14" font-weight="700" text-anchor="middle">☁️</text>
+    <text x="575" y="212" fill="#ecfccb" font-family="system-ui" font-size="12" font-weight="700">Cloud &amp; DevOps</text>
+    <text x="535" y="245" fill="#a1a1aa" font-family="system-ui" font-size="10">Docker, CI/CD, Git branching</text>
+    <rect x="535" y="265" width="170" height="18" rx="4" fill="#d4fb62" fill-opacity="0.15"/>
+    <text x="545" y="278" fill="#d4fb62" font-family="system-ui" font-size="9">19 Projets en cours</text>
+
+    <!-- Centralized Activity Feed -->
+    <rect x="80" y="320" width="640" height="120" rx="8" fill="#15200e" stroke="#d4fb62" stroke-opacity="0.2"/>
+    <text x="105" y="348" fill="#d4fb62" font-family="system-ui" font-size="12" font-weight="700">Événements &amp; Évaluations Récentes</text>
+    <text x="105" y="375" fill="#f4f4f5" font-family="system-ui" font-size="11">✓ Soutenance de fin de module Web Avancé (CMC Tamesna)</text>
+    <text x="105" y="405" fill="#f4f4f5" font-family="system-ui" font-size="11">✓ Déploiement des ateliers collaboratifs Agile Scrum</text>
+    <text x="590" y="375" fill="#a3e635" font-family="system-ui" font-size="10">Promotion 2025-2026</text>
+    <text x="590" y="405" fill="#a3e635" font-family="system-ui" font-size="10">Tamesna, Rabat</text>
+  </svg>

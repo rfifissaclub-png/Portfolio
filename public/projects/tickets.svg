@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+    <defs>
+      <linearGradient id="bg-tms" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#1c1206"/>
+        <stop offset="50%" stop-color="#2a1b0b"/>
+        <stop offset="100%" stop-color="#0f0903"/>
+      </linearGradient>
+      <linearGradient id="badge-tms" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f59e0b"/>
+        <stop offset="100%" stop-color="#fbbf24"/>
+      </linearGradient>
+    </defs>
+    <rect width="800" height="500" fill="url(#bg-tms)"/>
+    <g opacity="0.08" stroke="#fbbf24" stroke-width="1">
+      <path d="M0,50 H800 M0,100 H800 M0,150 H800 M0,200 H800 M0,250 H800 M0,300 H800 M0,350 H800 M0,400 H800 M0,450 H800"/>
+      <path d="M100,0 V500 M200,0 V500 M300,0 V500 M400,0 V500 M500,0 V500 M600,0 V500 M700,0 V500"/>
+    </g>
+    <rect x="50" y="40" width="700" height="420" rx="16" fill="#191107" stroke="#fbbf24" stroke-opacity="0.3" stroke-width="1.5"/>
+    <rect x="50" y="40" width="700" height="44" rx="16" fill="#0f0a04"/>
+    <circle cx="80" cy="62" r="6" fill="#ef4444" opacity="0.8"/>
+    <circle cx="102" cy="62" r="6" fill="#f59e0b" opacity="0.8"/>
+    <circle cx="124" cy="62" r="6" fill="#10b981" opacity="0.8"/>
+    <text x="400" y="67" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1">TMS · MULTI-TENANT TICKETING SYSTEM [PROJET DE STAGE]</text>
+
+    <!-- Header Stats Row -->
+    <rect x="75" y="105" width="195" height="75" rx="8" fill="#24170a" stroke="#f59e0b" stroke-opacity="0.3"/>
+    <text x="95" y="130" fill="#d97706" font-family="system-ui" font-size="11">Tickets Ouverts</text>
+    <text x="95" y="162" fill="#fef3c7" font-family="system-ui" font-size="24" font-weight="700">42 <tspan font-size="13" font-weight="400" fill="#f59e0b">actifs</tspan></text>
+
+    <rect x="290" y="105" width="195" height="75" rx="8" fill="#24170a" stroke="#f59e0b" stroke-opacity="0.3"/>
+    <text x="310" y="130" fill="#d97706" font-family="system-ui" font-size="11">Tenants / Organisations</text>
+    <text x="310" y="162" fill="#fef3c7" font-family="system-ui" font-size="24" font-weight="700">12 <tspan font-size="13" font-weight="400" fill="#10b981">isolés</tspan></text>
+
+    <rect x="505" y="105" width="220" height="75" rx="8" fill="#24170a" stroke="#f59e0b" stroke-opacity="0.3"/>
+    <text x="525" y="130" fill="#d97706" font-family="system-ui" font-size="11">SLA Résolution Moyenne</text>
+    <text x="525" y="162" fill="#fef3c7" font-family="system-ui" font-size="24" font-weight="700">1h 48m</text>
+
+    <!-- Ticket Queue Table -->
+    <rect x="75" y="200" width="650" height="240" rx="10" fill="#160e06" stroke="#fbbf24" stroke-opacity="0.2"/>
+    <text x="95" y="230" fill="#fbbf24" font-family="system-ui" font-size="13" font-weight="700">File de traitement par compétences (Skills-based routing)</text>
+
+    <g opacity="0.9">
+      <!-- Item 1 -->
+      <rect x="95" y="250" width="610" height="38" rx="6" fill="#261709"/>
+      <rect x="105" y="260" width="60" height="18" rx="4" fill="#ef4444" fill-opacity="0.2"/>
+      <text x="135" y="273" fill="#ef4444" font-family="system-ui" font-size="9" font-weight="700" text-anchor="middle">URGENT</text>
+      <text x="180" y="274" fill="#fef3c7" font-family="system-ui" font-size="11" font-weight="600">#TK-891 · Panne passerelle API Stripe</text>
+      <rect x="470" y="260" width="85" height="18" rx="4" fill="#f59e0b" fill-opacity="0.2"/>
+      <text x="512" y="273" fill="#fbbf24" font-family="system-ui" font-size="9" text-anchor="middle">Tenant: NexusCloud</text>
+      <text x="630" y="273" fill="#34d399" font-family="system-ui" font-size="10">Assigné: Tech L3</text>
+
+      <!-- Item 2 -->
+      <rect x="95" y="295" width="610" height="38" rx="6" fill="#1e1308"/>
+      <rect x="105" y="305" width="60" height="18" rx="4" fill="#f59e0b" fill-opacity="0.2"/>
+      <text x="135" y="318" fill="#fbbf24" font-family="system-ui" font-size="9" font-weight="700" text-anchor="middle">MEDIUM</text>
+      <text x="180" y="319" fill="#fef3c7" font-family="system-ui" font-size="11" font-weight="600">#TK-889 · Demande d’intégration SSO SAML</text>
+      <rect x="470" y="305" width="85" height="18" rx="4" fill="#f59e0b" fill-opacity="0.2"/>
+      <text x="512" y="318" fill="#fbbf24" font-family="system-ui" font-size="9" text-anchor="middle">Tenant: AlphaFin</text>
+      <text x="630" y="318" fill="#9ca3af" font-family="system-ui" font-size="10">En attente dev</text>
+
+      <!-- Item 3 -->
+      <rect x="95" y="340" width="610" height="38" rx="6" fill="#261709"/>
+      <rect x="105" y="350" width="60" height="18" rx="4" fill="#10b981" fill-opacity="0.2"/>
+      <text x="135" y="363" fill="#34d399" font-family="system-ui" font-size="9" font-weight="700" text-anchor="middle">NORMAL</text>
+      <text x="180" y="364" fill="#fef3c7" font-family="system-ui" font-size="11" font-weight="600">#TK-885 · Export rapports mensuels PDF / CSV</text>
+      <rect x="470" y="350" width="85" height="18" rx="4" fill="#f59e0b" fill-opacity="0.2"/>
+      <text x="512" y="363" fill="#fbbf24" font-family="system-ui" font-size="9" text-anchor="middle">Tenant: GreenTech</text>
+      <text x="630" y="363" fill="#10b981" font-family="system-ui" font-size="10">Résolu ✓</text>
+
+      <!-- Item 4 -->
+      <rect x="95" y="385" width="610" height="38" rx="6" fill="#1e1308"/>
+      <rect x="105" y="395" width="60" height="18" rx="4" fill="#3b82f6" fill-opacity="0.2"/>
+      <text x="135" y="408" fill="#60a5fa" font-family="system-ui" font-size="9" font-weight="700" text-anchor="middle">LOW</text>
+      <text x="180" y="409" fill="#fef3c7" font-family="system-ui" font-size="11" font-weight="600">#TK-880 · Mise à jour logo et charte portail client</text>
+      <rect x="470" y="395" width="85" height="18" rx="4" fill="#f59e0b" fill-opacity="0.2"/>
+      <text x="512" y="408" fill="#fbbf24" font-family="system-ui" font-size="9" text-anchor="middle">Tenant: MedHealth</text>
+      <text x="630" y="408" fill="#10b981" font-family="system-ui" font-size="10">Résolu ✓</text>
+    </g>
+  </svg>

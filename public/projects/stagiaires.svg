@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+    <defs>
+      <linearGradient id="bg-stg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#1f1109"/>
+        <stop offset="50%" stop-color="#331c10"/>
+        <stop offset="100%" stop-color="#120904"/>
+      </linearGradient>
+    </defs>
+    <rect width="800" height="500" fill="url(#bg-stg)"/>
+    <rect x="60" y="40" width="680" height="420" rx="14" fill="#1b0f09" stroke="#fb923c" stroke-opacity="0.3" stroke-width="1.5"/>
+    <rect x="60" y="40" width="680" height="44" rx="14" fill="#100804"/>
+    <circle cx="90" cy="62" r="6" fill="#ef4444" opacity="0.8"/>
+    <circle cx="112" cy="62" r="6" fill="#f59e0b" opacity="0.8"/>
+    <circle cx="134" cy="62" r="6" fill="#10b981" opacity="0.8"/>
+    <text x="400" y="67" fill="#fb923c" font-family="system-ui" font-size="12" font-weight="700" text-anchor="middle">SYSTÈME CRUD · ENREGISTREMENT DES STAGIAIRES</text>
+
+    <!-- Left Form Mockup -->
+    <g transform="translate(90, 105)">
+      <rect x="0" y="0" width="260" height="325" rx="8" fill="#24140b" stroke="#f97316" stroke-opacity="0.3"/>
+      <text x="20" y="30" fill="#fdba74" font-family="system-ui" font-size="13" font-weight="700">Formulaire d&#39;Inscription</text>
+      
+      <text x="20" y="60" fill="#cbd5e1" font-family="system-ui" font-size="10">Nom complet :</text>
+      <rect x="20" y="70" width="220" height="30" rx="4" fill="#190e07" stroke="#ea580c" stroke-opacity="0.4"/>
+      <text x="30" y="90" fill="#fed7aa" font-family="system-ui" font-size="11">Amine Benkirane</text>
+
+      <text x="20" y="120" fill="#cbd5e1" font-family="system-ui" font-size="10">Filière / Spécialité :</text>
+      <rect x="20" y="130" width="220" height="30" rx="4" fill="#190e07" stroke="#ea580c" stroke-opacity="0.4"/>
+      <text x="30" y="150" fill="#fed7aa" font-family="system-ui" font-size="11">Développement Web Full Stack</text>
+
+      <text x="20" y="180" fill="#cbd5e1" font-family="system-ui" font-size="10">Matricule &amp; Date :</text>
+      <rect x="20" y="190" width="220" height="30" rx="4" fill="#190e07" stroke="#ea580c" stroke-opacity="0.4"/>
+      <text x="30" y="210" fill="#fed7aa" font-family="system-ui" font-size="11">STG-2025-084 · 24/11</text>
+
+      <rect x="20" y="250" width="220" height="38" rx="6" fill="#ea580c"/>
+      <text x="130" y="274" fill="#ffffff" font-family="system-ui" font-size="12" font-weight="700" text-anchor="middle">Enregistrer Stagiaire ✓</text>
+    </g>
+
+    <!-- Right Data Table Mockup -->
+    <g transform="translate(370, 105)">
+      <rect x="0" y="0" width="340" height="325" rx="8" fill="#180e07" stroke="#f97316" stroke-opacity="0.2"/>
+      <text x="20" y="30" fill="#fdba74" font-family="system-ui" font-size="13" font-weight="700">Base MySQL / PHP</text>
+
+      <rect x="15" y="50" width="310" height="45" rx="6" fill="#24140b"/>
+      <text x="30" y="77" fill="#ffedd5" font-family="system-ui" font-size="11">Youssef El Hansali — DEV 2A</text>
+      <text x="280" y="77" fill="#34d399" font-family="system-ui" font-size="10">Validé</text>
+
+      <rect x="15" y="105" width="310" height="45" rx="6" fill="#1e1008"/>
+      <text x="30" y="132" fill="#ffedd5" font-family="system-ui" font-size="11">Othmane Cherkaoui — INFRA</text>
+      <text x="280" y="132" fill="#34d399" font-family="system-ui" font-size="10">Validé</text>
+
+      <rect x="15" y="160" width="310" height="45" rx="6" fill="#24140b"/>
+      <text x="30" y="187" fill="#ffedd5" font-family="system-ui" font-size="11">Hiba Tazi — DESIGN UI</text>
+      <text x="280" y="187" fill="#fbbf24" font-family="system-ui" font-size="10">En cours</text>
+
+      <rect x="15" y="215" width="310" height="45" rx="6" fill="#1e1008"/>
+      <text x="30" y="242" fill="#ffedd5" font-family="system-ui" font-size="11">Rachid Mansour — DATA</text>
+      <text x="280" y="242" fill="#34d399" font-family="system-ui" font-size="10">Validé</text>
+    </g>
+  </svg>
